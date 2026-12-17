@@ -1,0 +1,8 @@
+# Large datasets and archives (kept locally, not pushed)
+*.zip
+Train/
+Test/
+Meta/
+testing_images/
+chest_xray/
+.ipynb_checkpoints/
